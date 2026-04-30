@@ -45,6 +45,8 @@ services:
       SERVER_PORT: 8080
     ports:
       - "8080:8080"
+    cap_add:
+      - NET_ADMIN
     # LAB-1 placeholder — structured logging aktif edilince buraya env var eklenecek
     # SHOPWAVE_LOGGING_CORRELATION_ID_ENABLED: "true"
 
